@@ -1,0 +1,27 @@
+*"Prediction of Disease Resistance in Dairy Cattle Using Health and Management Indicators"*
+
+| Code | Breed     |
+| ---- | --------- |
+| 1    | Holstein  |
+| 2    | Jersey    |
+| 3    | Angus     |
+| 4    | Hereford  |
+| 5    | Simmental |
+
+
+| Code | Meaning |
+| ---- | ------- |
+| 0    | Female  |
+| 1    | Male    |
+
+
+| Code | Meaning        |
+| ---- | -------------- |
+| 0    | Not Vaccinated |
+| 1    | Vaccinated     |
+
+
+| Value | Meaning             |
+| ----- | ------------------- |
+| YES   | Disease Resistant   |
+| NO    | Disease Susceptible |
